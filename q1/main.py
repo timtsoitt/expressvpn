@@ -1,6 +1,4 @@
-from ast import While
 import os
-import json
 import requests
 import datetime
 import sys
